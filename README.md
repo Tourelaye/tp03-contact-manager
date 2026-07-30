@@ -1,26 +1,26 @@
-# 📇 Gestionnaire de Contacts avec Formulaire
+# Gestionnaire de Contacts avec Formulaire
 
 **TP 03** - Application web de gestion de contacts (CRUD) avec JSP/Servlet
 
-## 📋 Contenu du projet
+## Contenu du projet
 
 - **Contact.java** : Classe modèle avec getters/setters
 - **ContactServlet.java** : Servlet gérant les actions CRUD
 - **style.css** : CSS moderne et responsive
 - **web.xml** : Configuration du serveur Tomcat
 
-## ✨ Fonctionnalités implémentées
+## Fonctionnalités implémentées
 
-✅ **Créer** - Ajouter un nouveau contact via formulaire  
-✅ **Lire** - Afficher tous les contacts en tableau HTML  
-✅ **Mettre à jour** - Édition des contacts  
-✅ **Supprimer** - Suppression avec confirmation  
-✅ **Stockage en session** - Persistance pendant la session  
-✅ **UTF-8** - Support des accents (Ibrahima, Aïssatou...)  
-✅ **Validation** - Tous les champs obligatoires  
-✅ **BONUS** - Recherche par nom/prénom  
+ **Créer** - Ajouter un nouveau contact via formulaire  
+ **Lire** - Afficher tous les contacts en tableau HTML  
+ **Mettre à jour** - Édition des contacts  
+ **Supprimer** - Suppression avec confirmation  
+ **Stockage en session** - Persistance pendant la session  
+ **UTF-8** - Support des accents (Ibrahima, Aïssatou...)  
+ **Validation** - Tous les champs obligatoires  
+ **BONUS** - Recherche par nom/prénom  
 
-## 🚀 Installation et setup
+##  Installation et setup
 
 ### Prérequis
 
@@ -30,7 +30,7 @@
 
 ### Étapes d'installation
 
-#### 1️⃣ Créer un projet Dynamic Web Project
+#### 1- Créer un projet Dynamic Web Project
 
 ```bash
 # Dans Eclipse:
@@ -40,7 +40,7 @@ File → New → Dynamic Web Project
 - Nom du projet: `contact-manager`
 - Target runtime: Apache Tomcat v9.0
 
-#### 2️⃣ Placer les fichiers
+#### 2- Placer les fichiers
 
 ```
 contact-manager/
@@ -56,18 +56,18 @@ contact-manager/
 └── README.md
 ```
 
-#### 3️⃣ Compiler et déployer
+#### 3- Compiler et déployer
 
 - Click droit sur le projet → Run as → Run on Server
 - Tomcat 9.0 s'ouvre automatiquement
 
-#### 4️⃣ Accéder à l'appli
+#### 4- Accéder à l'appli
 
 ```
 http://localhost:8080/contact-manager/contacts
 ```
 
-## 💻 Utilisation
+##  Utilisation
 
 ### Afficher la liste des contacts
 ```
@@ -90,7 +90,7 @@ GET /contacts?action=supprimer&id=1
 GET /contacts?action=liste&recherche=Ali
 ```
 
-## 🌍 Mise en ligne sur GitHub
+## Mise en ligne sur GitHub
 
 ### **ÉTAPE 1: Créer un compte GitHub**
 
@@ -176,7 +176,7 @@ Copier l'URL HTTPS et envoyer au prof:
 https://github.com/TONNOM/tp03-contact-manager
 ```
 
-## ✅ Checklist avant soumission
+## Checklist avant soumission
 
 - [ ] Tous les fichiers Java compilent
 - [ ] Le servlet répond sur `http://localhost:8080/contact-manager/contacts`
@@ -189,7 +189,7 @@ https://github.com/TONNOM/tp03-contact-manager
 - [ ] Repository public sur GitHub
 - [ ] Lien envoyé au prof
 
-## 📞 Support
+## Support
 
 **Erreur "404 - Ressource not found"?**
 → Vérifier que l'URL est `/contact-manager/contacts` et pas `/contacts`
@@ -197,6 +197,6 @@ https://github.com/TONNOM/tp03-contact-manager
 **Contacts disparaissent au rafraîchissement?**
 → Normal! Ils sont stockés en session. Redémarrer le serveur les efface.
 
-## 📄 Licence
+## Licence
 
 Projet étudiant TP 03 - 2024
